@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grumpixel</title>
+<style>
+  :root { --bg:#fff; --fg:#1c1a17; --muted:#5f5b53; --accent:#b87410; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#17150f; --fg:#ece7da; --muted:#9a9384; --accent:#f2a73b; }
+  }
+  body {
+    background: var(--bg); color: var(--fg); margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px; line-height: 1.65;
+    min-height: 100vh; display: grid; place-items: center; padding: 40px 20px;
+  }
+  main { max-width: 46ch; text-align: center; }
+  img { image-rendering: pixelated; width: 96px; height: 96px; }
+  h1 { font-size: 1.6rem; margin: 20px 0 6px; }
+  p { color: var(--muted); margin: 0 0 22px; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAABHElEQVR42u3d0QkCQQxF0Si2oQhWYHlWYHlWIIgWslagkI9lk5lzv3UZ5pLwyM4yEQAAADOyy/7hcj4ttu03z9c7tad7W7YtBBBAAAiYl0M27TzuR7v2h+stlkw6UgFaEAEggAAQQAAIIAAEEIAoMAuK9Azkk/p9tZnSVutXAVoQASCAAHRPQdlUsHbq6JLKVIAWRAAIIADdU9Daqana81WAFgQCCAABUlC0mslUW48K0IIIAAEEgAACQAABIIAAxECzoGpvpqqtRwUQQAAIIACznQvKvpkaNR2pAC2IABBAAGY7F9TlS3nngrQgEEAACJCCYuhvtcyCtCAQQAAIIAAEEAACCAAB4TbVcJtquE1VCwIBBIAAAAAAjMIXPrE0+s6syCQAAAAASUVORK5CYII=" alt="Grumpixel" width="96" height="96">
+  <h1>Grumpixel</h1>
+  <p>Petits jeux en pixel art.</p>
+  <ul>
+    <li><a href="hippodrop/privacy/">HippoDrop — politique de confidentialité</a></li>
+  </ul>
+</main>
+</body>
+</html>
