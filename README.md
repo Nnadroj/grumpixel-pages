@@ -12,6 +12,7 @@ reste dans des dépôts privés séparés.
 | --- | --- |
 | `index.html` | Page d'accueil du studio |
 | `hippodrop/privacy/` | Politique de confidentialité d'HippoDrop |
+| `quigagne/privacy/` | Politique de confidentialité de Qui gagne ? (français puis anglais) |
 
 ## Ajouter un jeu
 
