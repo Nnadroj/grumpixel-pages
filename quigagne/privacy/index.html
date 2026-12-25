@@ -45,7 +45,7 @@
   <p class="langue"><a href="#english" lang="en" hreflang="en">English version</a></p>
 
   <h1>Politique de confidentialité — Qui gagne ?</h1>
-  <p class="sous-titre">Qui gagne ?, un jeu édité par Grumpixel (identifiant Android : com.grumpixel.whowouldwin).<br>Version du 23 décembre 2026.</p>
+  <p class="sous-titre">Qui gagne ?, un jeu édité par Grumpixel (identifiant Android : com.grumpixel.whowouldwin).<br>Version du 25 décembre 2026.</p>
 
   <div class="bref">
     <strong>En bref</strong>
@@ -53,6 +53,7 @@
       <li>Aucune inscription : ni e-mail, ni mot de passe, ni nom. L'app vous ouvre un compte anonyme toute seule.</li>
       <li>Nous gardons ce qu'il faut pour faire tourner le jeu : vos votes, vos coins, vos packs, les combats que vous créez.</li>
       <li>L'app affiche des publicités fournies par Google AdMob, qui collecte de son côté des données sur votre appareil.</li>
+      <li>L'app mesure son usage avec Google Analytics pour Firebase : ce que vous faites dans le jeu, jamais votre pseudo ni ce que vous écrivez.</li>
       <li>Vous pouvez supprimer votre compte à tout moment depuis le profil de l'app.</li>
     </ul>
   </div>
@@ -89,20 +90,30 @@
   <h3>Signalements et modération</h3>
   <p>Quand vous signalez un combat, nous gardons le combat visé, le motif choisi et l'identifiant de votre compte. Quand un texte est refusé par la modération, le refus est noté dans un journal avec l'identifiant du compte, la catégorie du refus et le texte concerné, pour traiter les abus répétés.</p>
 
-  <h3>Mesure d'usage</h3>
-  <p>L'app note sur notre serveur, avec l'identifiant de votre compte, le moment où vous lancez un partage. Cela nous sert à savoir si la fonction est utilisée. L'app ne contient aucun outil de mesure d'audience d'un tiers en dehors de ce que fait la régie publicitaire (voir plus bas).</p>
+  <h3 id="mesure">Mesure d'audience</h3>
+  <p>Qui gagne ? utilise Google Analytics pour Firebase, un service de Google, afin de comprendre comment le jeu est utilisé : combats votés, combats créés, partages, packs débloqués, pubs regardées. Nous consultons ces données sous forme de statistiques agrégées.</p>
+  <p><strong>Ce qui est envoyé à Google Analytics :</strong></p>
+  <ul>
+    <li>ce que vous faites dans l'app : les écrans ouverts, les étapes de l'introduction, vos votes (le combat, le camp choisi, le résultat), le passage d'un combat à l'autre, les partages, les combats que vous créez (les animaux choisis), les signalements (le combat et le motif choisi), l'ouverture de la boutique, les packs débloqués, les pubs regardées contre des coins, les coins gagnés et dépensés, l'ouverture du classement, le changement de langue ou de pseudo (le fait qu'il a changé, pas le pseudo), la suppression du compte ;</li>
+    <li>quatre repères sur votre progression : la langue de l'app, le nombre de packs débloqués, votre niveau, et une tranche de nombre de votes (par exemple « de 10 à 49 ») ;</li>
+    <li>ce que le composant de Google collecte de lui-même, d'après la documentation de Google : un identifiant propre à cette installation de l'app, qu'il range sur votre appareil ; l'identifiant publicitaire Android ; une position approximative, déduite de votre adresse IP après masquage ; le début et la durée de vos sessions, et les pubs affichées.</li>
+  </ul>
+  <p><strong>Ce qui n'est jamais envoyé à Google Analytics :</strong> votre pseudo, ce que vous écrivez (le pseudo que vous saisissez, la phrase qui décrit un combat), et l'identifiant de votre compte de jeu.</p>
+  <p><strong>Pourquoi :</strong> savoir si l'introduction est comprise, quels combats plaisent, si le partage et la boutique servent, et ce que rapportent les publicités, pour améliorer le jeu.</p>
+  <p><strong>Votre choix :</strong> la mesure est active dès le premier lancement, et l'app n'a pas de réglage pour la couper. Vous pouvez la limiter en réinitialisant ou en supprimant votre identifiant publicitaire dans les réglages Android (Confidentialité, puis Annonces), et l'arrêter en désinstallant l'app.</p>
+  <p>L'app note aussi sur notre propre serveur, avec l'identifiant de votre compte, le moment où vous lancez un partage, pour savoir si la fonction est utilisée.</p>
 
   <h3>Données techniques</h3>
   <p>Comme pour toute connexion à Internet, votre adresse IP est traitée par les serveurs de Google qui hébergent le jeu, pour acheminer les requêtes et protéger le service contre les abus. Notre propre code ne l'enregistre pas. L'app indique aussi à notre serveur la langue choisie.</p>
 
   <h3>Sur votre appareil</h3>
-  <p>L'app range sur votre appareil la session de votre compte anonyme, la langue choisie, l'étape de l'introduction, et votre choix concernant les publicités. Si la sauvegarde Android est activée sur votre appareil, ces données peuvent être copiées dans la sauvegarde de votre compte Google et restaurées quand l'app est réinstallée. Les photos d'animaux sont incluses dans l'app : les afficher ne déclenche aucune connexion vers un autre site.</p>
+  <p>L'app range sur votre appareil la session de votre compte anonyme, la langue choisie, l'étape de l'introduction, votre dernier niveau connu, et votre choix concernant les publicités. Si la sauvegarde Android est activée sur votre appareil, ces données peuvent être copiées dans la sauvegarde de votre compte Google et restaurées quand l'app est réinstallée. Les photos d'animaux sont incluses dans l'app : les afficher ne déclenche aucune connexion vers un autre site.</p>
 
   <h3>Ce que nous ne collectons pas</h3>
   <p>L'app ne demande pas l'accès à votre position précise, à vos contacts, à vos photos, à votre micro ni à votre caméra. Il n'y a aucun achat en argent réel, donc aucune donnée de paiement.</p>
 
   <h3>Sur quelle base</h3>
-  <p>Les données de compte et de jeu sont nécessaires pour fournir le jeu que vous utilisez. La modération, la lutte contre les abus et la mesure d'usage reposent sur notre intérêt légitime à garder le jeu sûr et en état de marche. Les publicités personnalisées reposent sur votre accord, là où la loi l'exige.</p>
+  <p>Les données de compte et de jeu sont nécessaires pour fournir le jeu que vous utilisez. La modération, la lutte contre les abus et la mesure d'usage sur notre serveur reposent sur notre intérêt légitime à garder le jeu sûr et en état de marche. La mesure d'audience par Google Analytics repose sur notre intérêt légitime à améliorer le jeu. Les publicités personnalisées reposent sur votre accord, là où la loi l'exige.</p>
 
   <h2 id="publicite">3. La publicité et vos choix</h2>
   <p>Le jeu est gratuit et financé par la publicité. Il y a deux emplacements : une page de pub dans le fil des combats, et une pub que vous choisissez de regarder dans la boutique pour gagner des coins. Les publicités sont fournies par Google AdMob.</p>
@@ -125,9 +136,10 @@
   <h2 id="tiers">4. Les prestataires qui reçoivent des données</h2>
   <ul>
     <li><strong>Google AdMob</strong> (publicité), dans les conditions décrites ci-dessus. Règles de Google : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations provenant de sites ou d'applications qui utilisent ses services</a> et <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a>. Détail de ce que collecte le composant publicitaire : <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">documentation de Google</a> (en anglais).</li>
+    <li><strong>Google Analytics pour Firebase</strong> (mesure d'audience), dans les conditions décrites dans la partie « Mesure d'audience ». Règles de Google : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations provenant de sites ou d'applications qui utilisent ses services</a>. Détail de ce que collecte le composant : <a href="https://support.google.com/analytics/answer/11582702?hl=fr">documentation de Google Analytics</a>. </li>
     <li><strong>Firebase</strong>, un service de Google, héberge le compte anonyme (Firebase Authentication), la base de données du jeu (Cloud Firestore) et le serveur (Cloud Functions). Google agit ici pour notre compte, comme sous-traitant. Règles de Firebase : <a href="https://firebase.google.com/support/privacy?hl=fr">Confidentialité et sécurité dans Firebase</a>.</li>
   </ul>
-  <p><strong>Où sont les données.</strong> La base de données du jeu est hébergée à Paris (France) et le serveur en Belgique. Le service de compte, Firebase Authentication, est exploité par Google depuis des centres de données situés aux États-Unis : l'identifiant de votre compte anonyme y est donc traité. Google déclare adhérer au cadre de protection des données UE–États-Unis (Data Privacy Framework).</p>
+  <p><strong>Où sont les données.</strong> La base de données du jeu est hébergée à Paris (France) et le serveur en Belgique. Le service de compte, Firebase Authentication, est exploité par Google depuis des centres de données situés aux États-Unis : l'identifiant de votre compte anonyme y est donc traité. Les données de mesure d'audience sont traitées par Google Analytics sur les serveurs de Google, qui peuvent être situés hors de l'Union européenne, notamment aux États-Unis. Google déclare adhérer au cadre de protection des données UE–États-Unis (Data Privacy Framework).</p>
   <p>Nous ne transmettons vos données à personne d'autre.</p>
   <p class="note">Les crédits des photos, dans le profil, contiennent des liens vers Wikimedia Commons. Si vous en ouvrez un, vous quittez l'app et ce sont les règles de ce site qui s'appliquent.</p>
 
@@ -137,6 +149,7 @@
     <li><strong>Compte anonyme chez Firebase Authentication :</strong> d'après Google, les adresses IP journalisées sont gardées quelques semaines ; après la suppression d'un compte, ses données sont retirées des systèmes actifs et de sauvegarde dans un délai de 180 jours.</li>
     <li><strong>Journaux techniques du serveur :</strong> 30 jours, la durée par défaut de Google Cloud.</li>
     <li><strong>Journal de modération, événements de mesure et trace des comptes supprimés :</strong> aucune durée n'est fixée à ce jour ; ils sont gardés tant que le jeu est en service. Vous pouvez en demander l'effacement (voir « Vos droits »).</li>
+    <li><strong>Données de Google Analytics :</strong> les données rattachées à un identifiant d'appareil sont gardées au plus 14 mois ; les statistiques agrégées ne sont pas concernées par cette limite.</li>
     <li><strong>Données collectées par Google AdMob :</strong> selon les règles de Google, citées plus haut.</li>
   </ul>
 
@@ -157,7 +170,8 @@
     <li>les signalements que vous avez envoyés : leur auteur est effacé, mais leur référence interne contient encore l'ancien identifiant technique du compte ;</li>
     <li>une trace de la suppression (l'identifiant technique du compte supprimé et la date), pour qu'il ne puisse pas être recréé ;</li>
     <li>cet ancien identifiant technique dans la liste de blocage des joueurs qui vous avaient bloqué ;</li>
-    <li>les lignes du journal de modération et les événements de mesure rattachés à cet ancien identifiant technique, pendant la durée indiquée plus haut.</li>
+    <li>les lignes du journal de modération et les événements de mesure rattachés à cet ancien identifiant technique, pendant la durée indiquée plus haut ;</li>
+    <li>les données déjà envoyées à Google Analytics, qui ne sont pas rattachées à l'identifiant de votre compte de jeu, pendant la durée indiquée plus haut.</li>
   </ul>
   <p><strong>Désinstaller l'app n'efface pas ces données.</strong> Un compte anonyme n'est accessible que depuis l'installation qui l'a créé, ou depuis sa sauvegarde Android si elle est activée : supprimez votre compte avant de désinstaller l'app.</p>
   <p><strong>Sans l'app :</strong> écrivez-nous à <a href="mailto:grumpixelstudio@gmail.com">grumpixelstudio@gmail.com</a>. Indiquez le pseudo du compte, affiché en haut du profil : c'est le seul moyen de retrouver un compte anonyme depuis l'extérieur de l'app.</p>
@@ -179,7 +193,7 @@
 
   <section lang="en" id="english">
   <h1>Privacy Policy — Who would win (Qui gagne ?)</h1>
-  <p class="sous-titre">Who would win, called “Qui gagne ?” in French, a game published by Grumpixel (Android package: com.grumpixel.whowouldwin).<br>Version of 23 December 2026.</p>
+  <p class="sous-titre">Who would win, called “Qui gagne ?” in French, a game published by Grumpixel (Android package: com.grumpixel.whowouldwin).<br>Version of 25 December 2026.</p>
 
   <div class="bref">
     <strong>In short</strong>
@@ -187,6 +201,7 @@
       <li>No sign-up: no email, no password, no name. The app opens an anonymous account for you on its own.</li>
       <li>We keep what the game needs to run: your votes, your coins, your packs, the fights you create.</li>
       <li>The app shows ads served by Google AdMob, which collects data about your device on its side.</li>
+      <li>The app measures how it is used with Google Analytics for Firebase: what you do in the game, never your username or anything you type.</li>
       <li>You can delete your account at any time from the profile screen.</li>
     </ul>
   </div>
@@ -223,20 +238,30 @@
   <h3>Reports and moderation</h3>
   <p>When you report a fight, we keep the fight concerned, the reason you chose and your account identifier. When a text is rejected by moderation, the rejection is recorded in a log with the account identifier, the category of the rejection and the text concerned, so that repeated abuse can be dealt with.</p>
 
-  <h3>Usage measurement</h3>
-  <p>The app records on our server, with your account identifier, the moment you start sharing a fight. This tells us whether the feature is used. The app contains no third-party audience measurement tool other than what the advertising service does (see below).</p>
+  <h3 id="en-analytics">Analytics</h3>
+  <p>Who would win uses Google Analytics for Firebase, a Google service, to understand how the game is used: fights voted on, fights created, shares, packs unlocked, ads watched. We look at this data as aggregated statistics.</p>
+  <p><strong>What is sent to Google Analytics:</strong></p>
+  <ul>
+    <li>what you do in the app: the screens you open, the steps of the introduction, your votes (the fight, the side you picked, the result), moving from one fight to the next, shares, the fights you create (the animals you picked), reports (the fight and the reason you chose), opening the shop, packs unlocked, ads watched for coins, coins earned and spent, opening the ranking, changing the language or your username (the fact that it changed, not the username), deleting your account;</li>
+    <li>four markers of your progress: the app language, the number of packs unlocked, your level, and a bracket for your number of votes (for example “10 to 49”);</li>
+    <li>what Google's component collects by itself, according to Google's documentation: an identifier specific to this installation of the app, which it stores on your device; the Android advertising ID; an approximate location, derived from your IP address after masking; the start and length of your sessions, and the ads shown.</li>
+  </ul>
+  <p><strong>What is never sent to Google Analytics:</strong> your username, anything you type (the username you enter, the sentence describing a fight), and your game account identifier.</p>
+  <p><strong>Why:</strong> to know whether the introduction is understood, which fights people like, whether sharing and the shop are used, and what the ads bring in, so that we can improve the game.</p>
+  <p><strong>Your choice:</strong> measurement is on from the first launch, and the app has no setting to turn it off. You can limit it by resetting or deleting your advertising ID in the Android settings (Privacy, then Ads), and stop it by uninstalling the app.</p>
+  <p>The app also records on our own server, with your account identifier, the moment you start sharing a fight, to know whether the feature is used.</p>
 
   <h3>Technical data</h3>
   <p>As with any internet connection, your IP address is processed by the Google servers that host the game, to route requests and protect the service against abuse. Our own code does not record it. The app also tells our server which language you chose.</p>
 
   <h3>On your device</h3>
-  <p>The app stores on your device the session of your anonymous account, the language you chose, the step you reached in the introduction, and your choice about ads. If Android backup is turned on for your device, this data may be copied to your Google Account backup and restored when the app is reinstalled. The animal photos are bundled with the app: displaying them does not connect to any other site.</p>
+  <p>The app stores on your device the session of your anonymous account, the language you chose, the step you reached in the introduction, your last known level, and your choice about ads. If Android backup is turned on for your device, this data may be copied to your Google Account backup and restored when the app is reinstalled. The animal photos are bundled with the app: displaying them does not connect to any other site.</p>
 
   <h3>What we do not collect</h3>
   <p>The app does not ask for access to your precise location, your contacts, your photos, your microphone or your camera. There are no real-money purchases, so no payment data.</p>
 
   <h3>On what basis</h3>
-  <p>Account and game data are needed to provide the game you are using. Moderation, abuse prevention and usage measurement rely on our legitimate interest in keeping the game safe and working. Personalised ads rely on your consent, where the law requires it.</p>
+  <p>Account and game data are needed to provide the game you are using. Moderation, abuse prevention and usage measurement on our server rely on our legitimate interest in keeping the game safe and working. Measurement with Google Analytics relies on our legitimate interest in improving the game. Personalised ads rely on your consent, where the law requires it.</p>
 
   <h2 id="en-ads">3. Advertising and your choices</h2>
   <p>The game is free and funded by advertising. There are two placements: an ad page in the feed of fights, and an ad you choose to watch in the shop to earn coins. Ads are served by Google AdMob.</p>
@@ -259,9 +284,10 @@
   <h2 id="en-third-parties">4. Service providers that receive data</h2>
   <ul>
     <li><strong>Google AdMob</strong> (advertising), as described above. Google's rules: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Details of what the advertising component collects: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's documentation</a>.</li>
+    <li><strong>Google Analytics for Firebase</strong> (analytics), as described in the “Analytics” section. Google's rules: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. Details of what the component collects: <a href="https://support.google.com/analytics/answer/11582702">Google Analytics documentation</a>. </li>
     <li><strong>Firebase</strong>, a Google service, hosts the anonymous account (Firebase Authentication), the game database (Cloud Firestore) and the server (Cloud Functions). Here Google acts on our behalf, as a processor. Firebase's rules: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
   </ul>
-  <p><strong>Where the data is.</strong> The game database is hosted in Paris (France) and the server in Belgium. The account service, Firebase Authentication, is run by Google from data centres located in the United States: your anonymous account identifier is therefore processed there. Google states that it adheres to the EU–U.S. Data Privacy Framework.</p>
+  <p><strong>Where the data is.</strong> The game database is hosted in Paris (France) and the server in Belgium. The account service, Firebase Authentication, is run by Google from data centres located in the United States: your anonymous account identifier is therefore processed there. Analytics data is processed by Google Analytics on Google's servers, which may be located outside the European Union, notably in the United States. Google states that it adheres to the EU–U.S. Data Privacy Framework.</p>
   <p>We do not pass your data to anyone else.</p>
   <p class="note">The photo credits, in the profile, contain links to Wikimedia Commons. If you open one, you leave the app and that site's own rules apply.</p>
 
@@ -271,6 +297,7 @@
     <li><strong>Anonymous account at Firebase Authentication:</strong> according to Google, logged IP addresses are kept for a few weeks; after an account is deleted, its data is removed from live and backup systems within 180 days.</li>
     <li><strong>Server technical logs:</strong> 30 days, Google Cloud's default period.</li>
     <li><strong>Moderation log, measurement events and record of deleted accounts:</strong> no period is set at this time; they are kept for as long as the game is in service. You can ask for them to be erased (see “Your rights”).</li>
+    <li><strong>Google Analytics data:</strong> data attached to a device identifier is kept for at most 14 months; aggregated statistics are not affected by this limit.</li>
     <li><strong>Data collected by Google AdMob:</strong> according to Google's rules, linked above.</li>
   </ul>
 
@@ -291,7 +318,8 @@
     <li>the reports you sent: their author is erased, but their internal reference still contains the former technical identifier of the account;</li>
     <li>a record of the deletion (the technical identifier of the deleted account and the date), so that it cannot be recreated;</li>
     <li>that former technical identifier in the block list of players who had blocked you;</li>
-    <li>the moderation log lines and measurement events attached to that former technical identifier, for the period stated above.</li>
+    <li>the moderation log lines and measurement events attached to that former technical identifier, for the period stated above;</li>
+    <li>data already sent to Google Analytics, which is not attached to your game account identifier, for the period stated above.</li>
   </ul>
   <p><strong>Uninstalling the app does not erase this data.</strong> An anonymous account can only be reached from the installation that created it, or from its Android backup if backup is turned on: delete your account before uninstalling the app.</p>
   <p><strong>Without the app:</strong> write to us at <a href="mailto:grumpixelstudio@gmail.com">grumpixelstudio@gmail.com</a>. Give the account's username, shown at the top of the profile: it is the only way to find an anonymous account from outside the app.</p>
